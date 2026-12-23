@@ -1,0 +1,33 @@
+{
+ "n": 3987,
+ "name": "On-Time Coach",
+ "function": "hands-on coach for credit & score with weekly challenges and progress tracking",
+ "palette": "#bef264",
+ "layout": "grid",
+ "port": 39870,
+ "defaults": [
+  100,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  1200.0,
+  450.0,
+  50.0,
+  750.0
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 60 L60 14 A46 46 0 0 1 100 82 Z\" fill=\"#bef264\"/><circle cx=\"60\" cy=\"60\" r=\"46\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"6\"/></svg>"
+}
